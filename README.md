@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋, I'm a Computer Science Student
 
-<!--
-**Py-Fix/Py-Fix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Languages & Skills
 
-Here are some ideas to get you started:
+- **C**  
+- **C#**  
+- **Java**  
+- **Python**  
+- **Haskell**  
+- **Bash**  
+- **Introduction to Assembly**  
+- **HTML**  
+- **CSS**  
+- **JavaScript**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📚 About Me
+I’m a computer science student exploring different programming paradigms and technologies. I enjoy building projects, learning new languages, and deepening my understanding of both high-level and low-level programming.
