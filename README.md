@@ -1,6 +1,6 @@
 # Hi there, I'm a Computer Science Student
 
-## Languages & Skills
+## Languages & Skills (learning for the most part)
 
 - **C**  
 - **C#**  
